@@ -1,9 +1,9 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:090979,50:6A00F4,100:00D4FF&height=230&section=header&text=SHUBHAM%20KUMAR&fontSize=48&fontColor=ffffff&fontAlignY=36&desc=Full%20Stack%20Developer%20%7C%20.NET%20Full%20Stack%20Developer&descAlignY=58&descSize=16" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:090979,50:6A00F4,100:00D4FF&height=230&section=header&text=SHUBHAM%20KUMAR&fontSize=48&fontColor=ffffff&fontAlignY=36&desc=Full%20Stack%20Developer%20%7C%20.NET%20Full%20Stack%20Developer&descAlignY=60&descSize=16" width="100%" />
 
-<a href="https://git.io/typing-svg">
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&duration=3000&pause=1000&color=00D4FF&center=true&vCenter=true&width=750&lines=Full+Stack+Developer;.%NET+Full+Stack+Developer;React.js+%7C+C%23+%7C+ASP.NET+Core;MySQL+Database+Developer;Building+Modern+Web+Applications;Always+Learning+New+Technologies" alt="Typing SVG" />
+<a href="https://readme-typing-svg.demolab.com">
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3000&pause=1000&color=00D4FF&center=true&vCenter=true&width=750&lines=Full+Stack+Developer;.NET+Full+Stack+Developer;React.js+%7C+C%23+%7C+ASP.NET+Core;MySQL+Database+Developer;Building+Modern+Web+Applications;Always+Learning+New+Technologies" />
 </a>
 
 <br/>
@@ -28,7 +28,7 @@ I enjoy developing modern, responsive and database-driven web applications using
 - 🔥 C# and ASP.NET Core
 - 🗄️ MySQL Database Management
 - 🌐 Full Stack Web Application Development
-- 🧩 REST API Development
+- 🔌 REST API Development
 - 📚 Continuously learning new technologies
 - 🎯 Focused on building real-world projects
 
@@ -191,39 +191,55 @@ I enjoy developing modern, responsive and database-driven web applications using
 
 <div align="center">
 
-<a href="https://github.com/shubhKrCh">
-<img height="180" src="https://github-readme-stats.vercel.app/api?username=shubhKrCh&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&rank_icon=github" />
-</a>
+<img src="https://img.shields.io/github/followers/shubhKrCh?style=for-the-badge&logo=github&label=GitHub%20Followers" />
 
-<a href="https://github.com/shubhKrCh">
-<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=shubhKrCh&layout=compact&theme=tokyonight&hide_border=true" />
-</a>
+<img src="https://img.shields.io/github/stars/shubhKrCh?style=for-the-badge&logo=github&label=Total%20Stars" />
 
 <br/><br/>
 
-<img width="75%" src="https://streak-stats.demolab.com?user=shubhKrCh&theme=tokyonight&hide_border=true" />
+<img src="https://streak-stats.demolab.com?user=shubhKrCh&theme=tokyonight&hide_border=true" width="75%" />
 
 </div>
 
 ---
 
-## 📈 GitHub Contribution Graph
+## 📈 GitHub Contribution Activity
 
 <div align="center">
 
+<img
+src="https://github.pumbas.net/api/contributions/shubhKrCh?colour=00D4FF&bgColour=0D1117&dotColour=8A2BE2&days=365&borderRadius=12"
+alt="Shubham Kumar GitHub Contribution Graph"
+width="100%"
+/>
+
+<br/>
+
+**365 Days of Coding Activity**
+
 <a href="https://github.com/shubhKrCh">
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=shubhKrCh&theme=tokyo-night&hide_border=true&area=true" width="100%" />
+<img src="https://img.shields.io/badge/VIEW-MY%20CONTRIBUTIONS-6A00F4?style=for-the-badge&logo=github" />
 </a>
 
 </div>
 
 ---
 
-## 🏆 GitHub Trophies
+## 🏆 GitHub Achievements
 
 <div align="center">
 
-<img src="https://github-profile-trophy.vercel.app/?username=shubhKrCh&theme=tokyonight&no-frame=true&no-bg=true&margin-w=5" width="100%" />
+<a href="https://github.com/shubhKrCh?tab=repositories">
+<img src="https://img.shields.io/badge/Explore-My%20Repositories-6A00F4?style=for-the-badge&logo=github" />
+</a>
+
+<a href="https://github.com/shubhKrCh?tab=stars">
+<img src="https://img.shields.io/badge/View-My%20Stars-00D4FF?style=for-the-badge&logo=github" />
+</a>
+
+<a href="https://github.com/shubhKrCh?tab=followers">
+<img src="https://img.shields.io/badge/Join-My%20Community-25D366?style=for-the-badge&logo=github" />
+</a>
 
 </div>
 
@@ -254,5 +270,3 @@ I enjoy developing modern, responsive and database-driven web applications using
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00D4FF,50:6A00F4,100:090979&height=140&section=footer" width="100%" />
 
 </div>
-
-<!-- END OF PROFILE README -->
