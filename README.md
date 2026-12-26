@@ -153,17 +153,7 @@ I enjoy developing modern, responsive and database-driven web applications using
 - User registration and authentication.
 - Repair request management.
 - Admin dashboard and tracking.
-
-### 03. AksharPRO Hindi Typing Studio
-
-**Technology:** HTML, CSS, JavaScript
-
-- Hindi typing practice application.
-- Hindi typing test engine.
-- Remington Gail and InScript keyboard support.
-- Typing speed and accuracy tracking.
-- Offline desktop application concept.
-
+  
 ### 04. LovelyCart
 
 **Technology:** HTML, CSS, JavaScript
