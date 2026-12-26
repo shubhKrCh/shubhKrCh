@@ -1,14 +1,16 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:090979,50:6A00F4,100:00D4FF&height=220&section=header&text=SHUBHAM%20KUMAR&fontSize=48&fontColor=ffffff&fontAlignY=38&desc=Frontend%20Developer%20%7C%20Full%20Stack%20Developer&descAlignY=60&descSize=17" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:090979,50:6A00F4,100:00D4FF&height=230&section=header&text=SHUBHAM%20KUMAR&fontSize=48&fontColor=ffffff&fontAlignY=36&desc=Full%20Stack%20Developer%20%7C%20.NET%20Full%20Stack%20Developer&descAlignY=58&descSize=16" width="100%" />
 
 <a href="https://git.io/typing-svg">
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&duration=3000&pause=1000&color=00D4FF&center=true&vCenter=true&width=650&lines=Frontend+Developer;React.js+Developer;Full+Stack+Developer;C%23+%7C+ASP.NET+Core+Developer;Always+Learning+New+Technologies" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&duration=3000&pause=1000&color=00D4FF&center=true&vCenter=true&width=750&lines=Full+Stack+Developer;.%NET+Full+Stack+Developer;React.js+%7C+C%23+%7C+ASP.NET+Core;MySQL+Database+Developer;Building+Modern+Web+Applications;Always+Learning+New+Technologies" alt="Typing SVG" />
 </a>
 
 <br/>
 
 <img src="https://komarev.com/ghpvc/?username=shubhKrCh&label=PROFILE%20VIEWS&color=6A00F4&style=for-the-badge" />
+
+<img src="https://img.shields.io/github/followers/shubhKrCh?label=Followers&style=for-the-badge&color=blue" />
 
 </div>
 
@@ -16,127 +18,19 @@
 
 ## 👨‍💻 About Me
 
-Hello! I'm **Shubham Kumar**, a BCA graduate and developer passionate about building modern, responsive and user-friendly web applications.
+Hello! I'm **Shubham Kumar**, a BCA graduate and passionate Full Stack Developer.
 
-- 💻 Frontend Developer
-- 🌐 Full Stack Development Enthusiast
-- ⚛️ Working with React.js and JavaScript
-- 🔧 Backend development with C# and ASP.NET Core
-- 🗄️ Database management using MySQL
-- 🚀 Interested in real-world software development
-- 📚 Always learning and improving my technical skills
+I enjoy developing modern, responsive and database-driven web applications using frontend and backend technologies.
 
----
-
-## 🛠️ Technical Skills
-
-### 🎨 Frontend Development
-
-<p align="left">
-<img src="https://skillicons.dev/icons?i=html,css,js,react,bootstrap" />
-</p>
-
-### ⚙️ Backend Development
-
-<p align="left">
-<img src="https://skillicons.dev/icons?i=cs,dotnet" />
-</p>
-
-### 🗄️ Database
-
-<p align="left">
-<img src="https://skillicons.dev/icons?i=mysql" />
-</p>
-
-### 🔧 Tools & Technologies
-
-<p align="left">
-<img src="https://skillicons.dev/icons?i=git,github,vscode,visualstudio" />
-</p>
-
----
-
-## 💻 Tech Stack
-
-| Category | Technologies |
-|---|---|
-| Frontend | HTML5, CSS3, JavaScript, React.js, Bootstrap |
-| Backend | C#, ASP.NET Core, .NET |
-| Database | MySQL, MySQL Workbench |
-| Version Control | Git, GitHub |
-| Code Editor | Visual Studio Code |
-| IDE | Visual Studio |
-
----
-
-## 🚀 Featured Projects
-
-### 1. Field Service Management (FSM)
-- React.js and Bootstrap frontend
-- C# ASP.NET Core backend
-- MySQL database
-- Service request tracking and reporting
-
-### 2. RepairPro
-- Repair management system
-- React.js frontend
-- ASP.NET Core backend
-- MySQL database
-- Admin, user and engineer management
-
-### 3. AksharPRO Hindi Typing Studio
-- Hindi typing practice application
-- HTML, CSS and JavaScript
-- Typing tests and result tracking
-- Offline desktop application concept
-
-### 4. LovelyCart
-- E-commerce web application
-- HTML, CSS and JavaScript
-- Shopping cart and order management
-- Admin dashboard and user profile
-
-### 5. Personal Developer Portfolio
-- Responsive portfolio website
-- HTML, CSS and JavaScript
-- Multiple themes
-- Projects and technical skills showcase
-
----
-
-## 📊 GitHub Statistics
-
-<div align="center">
-
-<img height="180" src="https://github-readme-stats.vercel.app/api?username=shubhKrCh&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" />
-
-<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=shubhKrCh&layout=compact&theme=tokyonight&hide_border=true" />
-
-<br/>
-
-<img width="75%" src="https://streak-stats.demolab.com?user=shubhKrCh&theme=tokyonight&hide_border=true" />
-
-</div>
-
----
-
-## 📈 Contribution Activity
-
-<div align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=shubhKrCh&theme=tokyo-night&hide_border=true&area=true" width="100%" />
-
-</div>
-
----
-
-## 🏆 GitHub Trophies
-
-<div align="center">
-
-<img src="https://github-profile-trophy.vercel.app/?username=shubhKrCh&theme=tokyonight&no-frame=true&no-bg=true&margin-w=5" width="100%" />
-
-</div>
+- 💻 Full Stack Developer
+- 🚀 .NET Full Stack Developer
+- ⚛️ React.js and JavaScript
+- 🔥 C# and ASP.NET Core
+- 🗄️ MySQL Database Management
+- 🌐 Full Stack Web Application Development
+- 🧩 REST API Development
+- 📚 Continuously learning new technologies
+- 🎯 Focused on building real-world projects
 
 ---
 
@@ -168,14 +62,197 @@ Hello! I'm **Shubham Kumar**, a BCA graduate and developer passionate about buil
 
 ---
 
+## 🛠️ Technical Skills
+
+### 🎨 Frontend Development
+
+<p align="left">
+<img src="https://skillicons.dev/icons?i=html,css,js,react,bootstrap" />
+</p>
+
+- HTML5
+- CSS3
+- JavaScript
+- React.js
+- Bootstrap
+- Responsive Web Design
+
+### ⚙️ Backend Development
+
+<p align="left">
+<img src="https://skillicons.dev/icons?i=cs,dotnet" />
+</p>
+
+- C#
+- ASP.NET Core
+- .NET
+- ASP.NET Core Web API
+- Backend Application Development
+
+### 🗄️ Database Management
+
+<p align="left">
+<img src="https://skillicons.dev/icons?i=mysql" />
+</p>
+
+- MySQL
+- MySQL Workbench
+- Database Design
+- SQL Queries
+- CRUD Operations
+
+### 🔧 Development Tools
+
+<p align="left">
+<img src="https://skillicons.dev/icons?i=git,github,vscode,visualstudio" />
+</p>
+
+- Git
+- GitHub
+- Visual Studio
+- Visual Studio Code
+
+---
+
+## 💻 My Technology Stack
+
+| Category | Technologies |
+|---|---|
+| Frontend | HTML5, CSS3, JavaScript |
+| Frontend Framework | React.js |
+| CSS Framework | Bootstrap |
+| Backend Language | C# |
+| Backend Framework | ASP.NET Core |
+| Platform | .NET |
+| API | ASP.NET Core Web API |
+| Database | MySQL |
+| Database Tool | MySQL Workbench |
+| Version Control | Git, GitHub |
+| IDE | Visual Studio, VS Code |
+
+---
+
+## 🚀 Featured Projects
+
+### 01. Field Service Management (FSM)
+
+**Technology:** React.js, Bootstrap, C#, ASP.NET Core, MySQL
+
+- Field service management website.
+- Service request tracking.
+- Service status updates.
+- Reports and data management.
+- Responsive professional dashboard.
+
+### 02. RepairPro
+
+**Technology:** React.js, Bootstrap, C#, ASP.NET Core, MySQL
+
+- Full Stack Repair Management System.
+- Admin, User and Engineer modules.
+- User registration and authentication.
+- Repair request management.
+- Admin dashboard and tracking.
+
+### 03. AksharPRO Hindi Typing Studio
+
+**Technology:** HTML, CSS, JavaScript
+
+- Hindi typing practice application.
+- Hindi typing test engine.
+- Remington Gail and InScript keyboard support.
+- Typing speed and accuracy tracking.
+- Offline desktop application concept.
+
+### 04. LovelyCart
+
+**Technology:** HTML, CSS, JavaScript
+
+- E-commerce website.
+- Product management.
+- Shopping cart.
+- Order management.
+- Admin dashboard.
+- User profile and theme customization.
+
+### 05. Personal Developer Portfolio
+
+**Technology:** HTML, CSS, JavaScript
+
+- Personal developer portfolio.
+- Responsive design.
+- Multiple professional themes.
+- Projects and skills showcase.
+- Resume section.
+
+---
+
+## 📊 GitHub Statistics
+
+<div align="center">
+
+<a href="https://github.com/shubhKrCh">
+<img height="180" src="https://github-readme-stats.vercel.app/api?username=shubhKrCh&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&rank_icon=github" />
+</a>
+
+<a href="https://github.com/shubhKrCh">
+<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=shubhKrCh&layout=compact&theme=tokyonight&hide_border=true" />
+</a>
+
+<br/><br/>
+
+<img width="75%" src="https://streak-stats.demolab.com?user=shubhKrCh&theme=tokyonight&hide_border=true" />
+
+</div>
+
+---
+
+## 📈 GitHub Contribution Graph
+
+<div align="center">
+
+<a href="https://github.com/shubhKrCh">
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=shubhKrCh&theme=tokyo-night&hide_border=true&area=true" width="100%" />
+</a>
+
+</div>
+
+---
+
+## 🏆 GitHub Trophies
+
+<div align="center">
+
+<img src="https://github-profile-trophy.vercel.app/?username=shubhKrCh&theme=tokyonight&no-frame=true&no-bg=true&margin-w=5" width="100%" />
+
+</div>
+
+---
+
+## 🎯 Current Focus
+
+- Full Stack Web Development
+- .NET Development
+- React.js Application Development
+- C# Programming
+- ASP.NET Core Web API
+- MySQL Database Management
+- Building Real-World Projects
+
+---
+
 ## 💡 Developer Quote
 
 <div align="center">
 
-"Code. Learn. Build. Improve. Repeat."
+### "Code. Learn. Build. Improve. Repeat."
 
-**Thanks for visiting my GitHub profile!**
+🚀 Building my future one project at a time.
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00D4FF,50:6A00F4,100:090979&height=120&section=footer" width="100%" />
+**Thank you for visiting my GitHub profile!**
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00D4FF,50:6A00F4,100:090979&height=140&section=footer" width="100%" />
 
 </div>
+
+<!-- END OF PROFILE README -->
